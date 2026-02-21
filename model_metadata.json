@@ -1,0 +1,23 @@
+{
+    "model_name": "Sequential DNN",
+    "model_type": "Deep Learning",
+    "test_accuracy": 0.6323529481887817,
+    "features": [
+        "Age",
+        "SystolicBP",
+        "DiastolicBP",
+        "BS",
+        "BodyTemp",
+        "HeartRate",
+        "MAP",
+        "PulsePressure",
+        "BS_Age"
+    ],
+    "classes": [
+        "high risk",
+        "low risk",
+        "mid risk"
+    ],
+    "dataset_size": 452,
+    "training_date": "2026-02-19 22:42:53"
+}
